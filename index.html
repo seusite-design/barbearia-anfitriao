@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia Anfitrião | O Melhor Corte em Gravatá - PE</title>
+    <meta name="description" content="Barbearia Anfitrião em Gravatá - PE. Experiência premium, cortes modernos e atendimento diferenciado. Agende seu horário!">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Barbearia Anfitrião | Gravatá - PE">
+    <meta property="og:description" content="A barbearia de confiança em Gravatá. Estilo, conforto e qualidade.">
+    <meta property="og:image" content="https://lh3.googleusercontent.com/p/AF1QipOQ8jrnpqoQbur9e-dP4jdOFUX-uJzdlxPKB74B=w408-h558-k-no">
+    <meta property="og:url" content="https://barbearia-anfitriao.github.io">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BarberShop",
+      "name": "Barbearia Anfitrião",
+      "image": "https://lh3.googleusercontent.com/p/AF1QipOQ8jrnpqoQbur9e-dP4jdOFUX-uJzdlxPKB74B=w408-h558-k-no",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Coronel Estevam Câmara, 86",
+        "addressLocality": "Gravatá",
+        "addressRegion": "PE",
+        "postalCode": "55641-260",
+        "addressCountry": "BR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -8.2038082,
+        "longitude": -35.5705523
+      },
+      "url": "http://www.instagram.com/barbeariaanfitriao",
+      "telephone": "+5581999129536",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "49"
+      }
+    }
+    </script>
+
+    <style>
+        :root {
+            --primary: #D4AF37;
+            --primary-hover: #C5A028;
+            --bg-dark: #121212;
+            --bg-light: #1e1e1e;
+            --text-white: #ffffff;
+            --text-gray: #b0b0b0;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        header {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://lh3.googleusercontent.com/p/AF1QipOQ8jrnpqoQbur9e-dP4jdOFUX-uJzdlxPKB74B=w1080-h1920-k-no') no-repeat center center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 4rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            animation: fadeInDown 1s ease;
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            font-weight: 300;
+            max-width: 600px;
+            animation: fadeInUp 1s ease 0.5s both;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 15px 40px;
+            background-color: var(--primary);
+            color: #000;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 50px;
+            transition: var(--transition);
+            animation: fadeInUp 1s ease 1s both;
+        }
+
+        .cta-button:hover {
+            background-color: var(--primary-hover);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(212, 175, 55, 0.3);
+        }
+
+        /* Sections */
+        section {
+            padding: 100px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            text-align: center;
+            color: var(--primary);
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: var(--primary);
+            margin: 10px auto;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+        }
+
+        .rating {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 20px;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .stars {
+            color: #f1c40f;
+        }
+
+        /* Location */
+        .map-container {
+            width: 100%;
+            height: 450px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Contact */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+
+        .contact-card {
+            background-color: var(--bg-light);
+            padding: 40px;
+            border-radius: 15px;
+            transition: var(--transition);
+        }
+
+        .contact-card:hover {
+            transform: translateY(-10px);
+            background-color: #252525;
+        }
+
+        .contact-card i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .contact-card a {
+            color: var(--text-white);
+            text-decoration: none;
+            font-size: 1.2rem;
+            display: block;
+            margin-top: 10px;
+            transition: var(--transition);
+        }
+
+        .contact-card a:hover {
+            color: var(--primary);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0a0a0a;
+            padding: 50px 20px;
+            text-align: center;
+            border-top: 1px solid #333;
+        }
+
+        .social-links {
+            margin-bottom: 20px;
+        }
+
+        .social-links a {
+            color: var(--text-white);
+            font-size: 1.5rem;
+            margin: 0 15px;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            color: var(--primary);
+        }
+
+        /* Animations */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            .hero-subtitle { font-size: 1.1rem; }
+            .about-content { grid-template-columns: 1fr; }
+            section { padding: 60px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Barbearia Anfitrião</h1>
+        <p class="hero-subtitle">Excelência em cada corte, tradição em cada detalhe. Onde você é sempre o convidado de honra.</p>
+        <a href="https://wa.me/5581999129536" class="cta-button" target="_blank">Agendar Horário</a>
+    </header>
+
+    <section id="sobre">
+        <h2>Sobre Nós</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>A <strong>Barbearia Anfitrião</strong> é referência em Gravatá - PE para quem busca um corte de cabelo impecável e uma barba bem cuidada. Nosso ambiente foi pensado para proporcionar conforto e uma experiência premium a cada cliente.</p>
+                <p style="margin-top: 20px;">Combinamos técnicas tradicionais com as tendências mais modernas da barbearia para garantir que você saia com a sua melhor versão.</p>
+                <div class="rating">
+                    <span class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </span>
+                    <span>4.9 / 5 (49 avaliações no Google)</span>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="https://lh3.googleusercontent.com/p/AF1QipOQ8jrnpqoQbur9e-dP4jdOFUX-uJzdlxPKB74B=w408-h558-k-no" alt="Fachada Barbearia Anfitrião">
+            </div>
+        </div>
+    </section>
+
+    <section id="localizacao">
+        <h2>Onde Estamos</h2>
+        <div class="map-container">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3947.665313936087!2d-35.5731271852183!3d-8.20380819409607!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7aa3727cd75e0ff%3A0x54373008eb97ac69!2sBarbearia%20Anfitri%C3%A3o!5e0!3m2!1spt-BR!2sbr!4v1690000000000!5m2!1spt-BR!2sbr"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+        <p style="text-align: center; margin-top: 20px;">
+            <i class="fas fa-location-dot" style="color: var(--primary);"></i>
+            Rua Coronel Estevam Câmara, 86 - Centro, Gravatá - PE, 55641-260
+        </p>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <div class="contact-grid">
+            <div class="contact-card">
+                <i class="fab fa-whatsapp"></i>
+                <h3>WhatsApp</h3>
+                <a href="https://wa.me/5581999129536" target="_blank">(81) 99912-9536</a>
+            </div>
+            <div class="contact-card">
+                <i class="fas fa-phone"></i>
+                <h3>Telefone</h3>
+                <a href="tel:81999129536">(81) 99912-9536</a>
+            </div>
+            <div class="contact-card">
+                <i class="fab fa-instagram"></i>
+                <h3>Instagram</h3>
+                <a href="http://www.instagram.com/barbeariaanfitriao" target="_blank">@barbeariaanfitriao</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="social-links">
+            <a href="http://www.instagram.com/barbeariaanfitriao" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/5581999129536" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p>&copy; 2024 Barbearia Anfitrião. Todos os direitos reservados.</p>
+        <p style="font-size: 0.8rem; color: var(--text-gray); margin-top: 10px;">Desenvolvido com sofisticação em Gravatá.</p>
+    </footer>
+
+    <script>
+        // Reveal on scroll
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(50px)';
+            section.style.transition = 'all 0.8s ease-out';
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
